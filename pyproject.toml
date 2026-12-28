@@ -23,7 +23,7 @@ dev = [
     "pre-commit>=4.7.0,<5",
     "ruff>=0.17.8,<1",
     "mypy>=2.5.0,<3",
-    "pylint>=4.2.0,<5",
+    "pylint>=4.2.1,<5",
     "flake8==7.5.0",
     "flake8-functions==0.1.0",
     "vulture>=2.11,<3",
@@ -182,7 +182,7 @@ min_confidence = 80
 [dependency-groups]
 dev = [
     "pip-audit>=2.10.0,<3",
-    "zensical>=0.1.7,<1",
+    "zensical>=0.1.8,<1",
     "packaging>=26.4,<27",
     "pyyaml>=6.0.5,<7",
     "types-PyYAML>=6,<7",
